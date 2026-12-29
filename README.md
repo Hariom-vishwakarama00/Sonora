@@ -6,8 +6,8 @@ This repository documents the Sonora Android app, including installation and rel
 
 ## Android Requirements
 
-- Android 8.0 or newer
-- Approximately 17 MB of storage for the app package
+- Android 7.0 or newer
+- Approximately 2.8 MB of storage for the app package
 
 ## Installation
 
